@@ -253,6 +253,8 @@
         "statusPausedNote": "This foundation is not taking new applications right now. Check back, or ask your transplant social worker about other grants.",
         "categories": {
         "Foundation": "Foundation",
+        "Specialty Pharmacy": "Specialty Pharmacy",
+        "Patient Education": "Patient Education",
         "Low-Cost Pharmacy": "Low-Cost Pharmacy",
         "Support Group": "Support Group",
         "Medication Database": "Medication Database",
