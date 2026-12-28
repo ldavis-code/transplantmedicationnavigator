@@ -8,14 +8,14 @@ const SITE_NAME = 'Transplant Medication Navigator™';
 
 export const seoMetadata = {
   home: {
-    // Matches og:title — the bare brand name gave the English search result
-    // no words about what the site does (the Spanish page already had them).
-    title: 'Free Transplant Medication Help | Transplant Medication Navigator™',
+    // Matches og:title. The site's message, chosen by Lorrinda; the
+    // description below carries the search words (cost, programs, drug names).
+    title: 'A transplant saves a life. Access to medication helps protect it. | Transplant Medication Navigator™',
     description: 'Find programs that may lower or cover the cost of transplant medicines if you qualify. Find help paying for tacrolimus, mycophenolate, immunosuppressants. Compare prices, copay foundations & grants for kidney, liver, heart transplant patients. Created by a transplant recipient.',
     canonical: `${BASE_URL}/`,
-    ogTitle: 'Free Transplant Medication Help | Transplant Medication Navigator™',
+    ogTitle: 'A transplant saves a life. Access to medication helps protect it. | Transplant Medication Navigator™',
     ogDescription: 'Find programs that may lower or cover the cost of transplant medicines if you qualify, including tacrolimus, mycophenolate & other immunosuppressants. Compare prices, find copay foundations & grants. Created by a transplant recipient.',
-    twitterTitle: 'Free Transplant Medication Help | Medication Navigator',
+    twitterTitle: 'A transplant saves a life. Access to medication helps protect it. | Medication Navigator',
     twitterDescription: 'Find programs that may lower or cover the cost of your medicines if you qualify. Compare prices, find copay foundations & grants for transplant patients.',
     breadcrumbName: 'Home',
     es: {
@@ -23,7 +23,7 @@ export const seoMetadata = {
       // page was the one left on the bare brand name, so the /es/ search
       // result had no Spanish words in its headline while its description
       // was fully Spanish.
-      title: 'Ayuda gratis para pagar sus medicamentos de trasplante | Transplant Medication Navigator™',
+      title: 'Un trasplante salva una vida. El acceso a los medicamentos ayuda a protegerla. | Transplant Medication Navigator™',
       description: 'Sus medicamentos de trasplante podrían ser gratis si califica. Encuentre Programas de Asistencia al Paciente y ayuda para pagar tacrolimus, micofenolato e inmunosupresores. Compare precios y encuentre fundaciones de copago y ayudas para pacientes de trasplante de riñón, hígado y corazón.',
       breadcrumbName: 'Inicio',
     },
