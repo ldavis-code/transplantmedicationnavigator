@@ -33,8 +33,8 @@
   {
     "name": "Donate Life America",
     "url": "https://donatelife.net/",
-    "description": "Connects transplant patients with local resources, events, and support groups across the United States.",
-    "category": "Support Group"
+    "description": "Teaches people about organ, eye, and tissue donation and helps them sign up as donors. Has donation facts, a national donor registry, and stories from donor families and recipients.",
+    "category": "Patient Education"
   },
   {
     "name": "Drugs.com",
@@ -57,13 +57,13 @@
   {
     "name": "HealthWell Foundation",
     "url": "https://www.healthwellfoundation.org/",
-    "description": "Helps patients who don't have enough insurance coverage. Pays for copays, travel costs, and insurance premiums.",
+    "description": "Helps people who have insurance but still can't afford care. Funds can help pay for copays, premiums, and other costs. The transplant medicine fund is only for people with Medicare. It was closed to new patients as of December 2026. Check the site often, because funds can reopen.",
     "category": "Foundation"
   },
   {
     "name": "Heartfelt Help Foundation",
     "url": "https://www.heartfelthelpfoundation.com/",
-    "description": "Helps heart transplant patients in Northern California who need money help. Pays for housing near the hospital and other costs insurance doesn't cover.",
+    "description": "Helps heart transplant patients at San Francisco Bay Area hospitals who need money help. Pays for housing near the hospital and other costs insurance doesn't cover.",
     "category": "Foundation"
   },
   {
@@ -87,7 +87,7 @@
   {
     "name": "TotalAssist",
     "url": "https://totalassist.org/",
-    "description": "TotalAssist is the nation's largest charitable patient assistance program. Nearly 150 disease-specific and health equity funds help pay for copays, coinsurance, deductibles, insurance premiums, and treatment costs, with no wait lists, instant eligibility in most cases, and a six-month lookback. Apply at portal.totalassist.org or call 866-512-3861.",
+    "description": "The nation's largest charitable patient assistance program. More than 150 funds help pay for copays, deductibles, insurance premiums, and treatment costs. Many funds are closed at times. The organ transplant fund was closed as of December 2026. Sign up for alerts at totalassist.org/notify or call 866-512-3861 to ask when it opens.",
     "category": "Foundation"
   },
   {
@@ -111,7 +111,7 @@
   {
     "name": "Good Days",
     "url": "https://mygooddays.org/patients/",
-    "description": "Helps pay copays, travel costs, and insurance premiums. Each fund covers one disease, so check the list first: there is no transplant fund, but funds like chronic kidney disease, hepatitis C, and CMV retinitis fit many transplant patients.",
+    "description": "Helps pay copays, travel costs, and insurance premiums. Each fund covers one disease, and there is no transplant fund. As of December 2026, the hepatitis C and CMV retinitis funds were open. The chronic kidney disease fund was waiting for more money. Check the fund list before you apply.",
     "category": "Foundation"
   }
 ]

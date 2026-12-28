@@ -1810,12 +1810,12 @@
       "eligibility": {
         "commercial": true,
         "medicare": true,
-        "medicaid": false,
+        "medicaid": true,
         "uninsured": false
       },
       "incomeLimit": "500% FPL",
       "maxBenefit": "Varies by fund",
-      "notes": "The nation's largest charitable patient assistance program, with nearly 150 disease-specific and health equity funds, no wait lists, and instant eligibility decisions in most cases. Apply at portal.totalassist.org or call 866-512-3861."
+      "notes": "The nation's largest charitable patient assistance program, with more than 150 disease-specific and health equity funds. Its organ transplant fund was closed as of December 2026. Sign up for alerts at totalassist.org/notify. Apply at portal.totalassist.org or call 866-512-3861."
     },
     "american-kidney-fund": {
       "programId": "american-kidney-fund",

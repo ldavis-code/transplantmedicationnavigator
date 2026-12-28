@@ -491,7 +491,7 @@
     "totalassist": {
       "commercial": true,
       "medicare": true,
-      "medicaid": false,
+      "medicaid": true,
       "uninsured": false
     },
     "american-kidney-fund": {
