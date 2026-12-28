@@ -33,8 +33,8 @@
   {
     "name": "Donate Life America",
     "url": "https://donatelife.net/",
-    "description": "Conecta a los pacientes de trasplante con recursos locales, eventos y grupos de apoyo en todo Estados Unidos.",
-    "category": "Support Group"
+    "description": "Informa sobre la donación de órganos, ojos y tejidos y ayuda a las personas a registrarse como donantes. Tiene datos sobre la donación, un registro nacional de donantes e historias de familias donantes y receptores.",
+    "category": "Patient Education"
   },
   {
     "name": "Drugs.com",
@@ -57,13 +57,13 @@
   {
     "name": "HealthWell Foundation",
     "url": "https://www.healthwellfoundation.org/",
-    "description": "Ayuda a pacientes que no tienen suficiente cobertura de seguro. Paga copagos, costos de viaje y primas de seguro.",
+    "description": "Ayuda a personas que tienen seguro pero aun así no pueden pagar su atención. Los fondos pueden ayudar con copagos, primas y otros costos. El fondo para medicinas de trasplante es solo para personas con Medicare. Estaba cerrado para pacientes nuevos en diciembre de 2026. Revise el sitio con frecuencia, porque los fondos pueden volver a abrir.",
     "category": "Foundation"
   },
   {
     "name": "Heartfelt Help Foundation",
     "url": "https://www.heartfelthelpfoundation.com/",
-    "description": "Ayuda a pacientes de trasplante de corazón en el norte de California que necesitan ayuda económica. Paga vivienda cerca del hospital y otros costos que el seguro no cubre.",
+    "description": "Ayuda a pacientes de trasplante de corazón en hospitales del Área de la Bahía de San Francisco que necesitan ayuda económica. Paga vivienda cerca del hospital y otros costos que el seguro no cubre.",
     "category": "Foundation"
   },
   {
@@ -87,7 +87,7 @@
   {
     "name": "TotalAssist",
     "url": "https://totalassist.org/",
-    "description": "TotalAssist es el programa benéfico de asistencia al paciente más grande del país. Casi 150 fondos ayudan a pagar copagos, coseguro, deducibles, primas del seguro y costos del tratamiento. No hay listas de espera y, en la mayoría de los casos, le dicen al instante si califica. También puede reembolsar gastos de los últimos seis meses. Solicite en portal.totalassist.org o llame al 866-512-3861.",
+    "description": "El programa benéfico de asistencia al paciente más grande del país. Más de 150 fondos ayudan a pagar copagos, deducibles, primas del seguro y costos del tratamiento. Muchos fondos cierran por temporadas. El fondo de trasplante de órganos estaba cerrado en diciembre de 2026. Pida avisos en totalassist.org/notify o llame al 866-512-3861 (presione 2 para español) para preguntar cuándo abre.",
     "category": "Foundation"
   },
   {
@@ -111,7 +111,7 @@
   {
     "name": "Good Days",
     "url": "https://mygooddays.org/patients/",
-    "description": "Ayuda a pagar copagos, costos de viaje y primas de seguro. Cada fondo cubre una sola enfermedad, así que revise la lista primero: no hay un fondo de trasplante, pero fondos como enfermedad renal crónica, hepatitis C y retinitis por CMV sirven para muchos pacientes de trasplante.",
+    "description": "Ayuda a pagar copagos, costos de viaje y primas de seguro. Cada fondo cubre una sola enfermedad y no hay un fondo de trasplante. En diciembre de 2026, los fondos de hepatitis C y retinitis por CMV estaban abiertos. El fondo de enfermedad renal crónica esperaba más dinero. Revise la lista de fondos antes de solicitar.",
     "category": "Foundation"
   }
 ]
