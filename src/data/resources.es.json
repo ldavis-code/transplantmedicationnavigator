@@ -13,6 +13,18 @@
     "status": "paused"
   },
   {
+    "name": "CareDx (sitio para pacientes)",
+    "url": "https://www.caredx.com/patients",
+    "description": "Guías gratis de una empresa de pruebas para trasplantes. Aprenda sobre la cirugía, la recuperación y la vida después de un trasplante de riñón, corazón o pulmón. El sitio está en inglés y abre en la página de riñón. Use el menú para elegir corazón o pulmón.",
+    "category": "Patient Education"
+  },
+  {
+    "name": "CareDx Pharmacy",
+    "url": "https://www.caredx.com/patients/pharmacy-for-transplant-patients",
+    "description": "Una farmacia solo para pacientes de trasplante. Atiende a receptores de riñón, corazón y pulmón, y también puede surtir sus otras medicinas. Acepta la mayoría de los seguros principales, incluidos Medicare y Medicaid si califica. Llame al 888-426-6015 para preguntar por su cobertura.",
+    "category": "Specialty Pharmacy"
+  },
+  {
     "name": "Cost Plus Drugs",
     "url": "https://costplusdrugs.com/",
     "description": "Una farmacia en línea de bajo costo con precios claros y bajos. Sirve para comparar los precios en efectivo con lo que paga con su seguro.",

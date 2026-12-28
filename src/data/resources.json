@@ -13,6 +13,18 @@
     "status": "paused"
   },
   {
+    "name": "CareDx Patient Site",
+    "url": "https://www.caredx.com/patients",
+    "description": "Free guides from a transplant testing company. Learn about surgery, recovery, and life after a kidney, heart, or lung transplant. Opens on the kidney page. Use the menu to pick heart or lung.",
+    "category": "Patient Education"
+  },
+  {
+    "name": "CareDx Pharmacy",
+    "url": "https://www.caredx.com/patients/pharmacy-for-transplant-patients",
+    "description": "A pharmacy just for transplant patients. Supports kidney, heart, and lung recipients and can fill your other medicines too. Takes most major insurance, including Medicare and Medicaid if you qualify. Call 888-426-6015 to ask about your coverage.",
+    "category": "Specialty Pharmacy"
+  },
+  {
     "name": "Cost Plus Drugs",
     "url": "https://costplusdrugs.com/",
     "description": "A low-cost online pharmacy with clear, low prices. Good for comparing cash prices to what you pay with insurance.",
